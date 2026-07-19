@@ -1,0 +1,7 @@
+services:
+  mi-servidor-web:
+    image: nginx:alpine
+    ports:
+      - "80:80"
+    volumes:
+      - ./src:/usr/share/nginx/html
